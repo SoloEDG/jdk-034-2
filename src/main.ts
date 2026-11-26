@@ -1,5 +1,5 @@
 import { createApp } from 'vue';
-import ChallengeApp from './app/ChallengeApp.vue';
+import DrillApp from './app/DrillApp.vue';
 import './app/styles.css';
 
-createApp(ChallengeApp).mount('#app');
+createApp(DrillApp).mount('#app');

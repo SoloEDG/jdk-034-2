@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "vite --host 127.0.0.1", "build": "vite build", "typecheck": "vue-tsc --noEmit" },
+  "scripts": { "dev": "vite --host 127.0.0.1", "build": "vite build", "typecheck": "vue-tsc --noEmit", "selftest": "node tests/run.mjs tests/selftest.ts && node node_modules/.cache-run.mjs" },
   "dependencies": { "vue": "^3.5.24", "lucide-vue-next": "^0.468.0" },
   "devDependencies": { "@vitejs/plugin-vue": "^6.0.2", "@vue/compiler-sfc": "^3.5.24", "typescript": "~5.9.3", "vite": "^7.2.2", "vue-tsc": "^3.1.4" }
 }

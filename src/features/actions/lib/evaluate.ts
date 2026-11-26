@@ -1,7 +1,8 @@
 import type { Contacts, Move, Preview, Route } from '../../../shared/types';
-import { holdAt } from '../../wall';
-import { balance, isHand, measureReach } from '../../limbs';
-import { moveCost } from '../../stamina';
+import { holdAt } from '../../wall/lib/holds';
+import { balance } from '../../limbs/lib/support';
+import { isHand, measureReach } from '../../limbs/lib/reach';
+import { moveCost } from '../../stamina/lib/cost';
 
 export function evaluate(route: Route, contacts: Contacts, move: Move, energy: number): Preview | null {
   const target = holdAt(route, move.target);
